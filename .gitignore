@@ -1,0 +1,28 @@
+# ОС и проводник
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Зависимости и кэш
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Секреты и локальные настройки
+.env
+.env.*
+secrets.*
+config.local.*
+
+# Архивы и локальные копии
+*.zip
+*.7z
+*.rar

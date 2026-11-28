@@ -1,0 +1,12 @@
+{
+  "name": "plm-erp-integration-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Кликабельный прототип подсистемы интеграции PLM- и ERP-систем (IPS PLM ↔ 1С:ERP) к курсовому проекту",
+  "author": "Недвецкий Константин Иванович (группа УИР-231)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "python -m http.server 8080"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PLM ↔ ERP — кликабельный прототип интеграции</title>
+  <meta name="description" content="Кликабельный прототип подсистемы интеграции PLM- и ERP-систем (IPS PLM ↔ 1С:ERP) к курсовому проекту.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/dashboard" aria-label="На главную">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7v10H4zM13 7h7v4h-7zM13 13h7v4h-7z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>PLM&nbsp;↔&nbsp;ERP</strong>
+          <small>Интеграция данных</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-nav="dashboard">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v7H4zM14 4h6v4h-6zM14 11h6v9h-6zM4 14h6v6H4z"/></svg>
+          <span>Обзор</span>
+        </a>
+        <a href="#/products" data-nav="products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 2.3L6.3 8.5 12 11.7l5.7-3.2L12 5.3zM6 10.3v5l5 2.8v-5l-5-2.8zm7 7.8l5-2.8v-5l-5 2.8v5z"/></svg>
+          <span>Изделия</span>
+        </a>
+        <a href="#/nsi" data-nav="nsi">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4.4 0 8 1.3 8 3v12c0 1.7-3.6 3-8 3s-8-1.3-8-3V6c0-1.7 3.6-3 8-3zm0 2c-3.6 0-6 .9-6 1s2.4 1 6 1 6-.9 6-1-2.4-1-6-1zM6 9.2V12c1.3.6 3.4 1 6 1s4.7-.4 6-1V9.2c-1.5.5-3.7.8-6 .8s-4.5-.3-6-.8zm0 5V17c1.3.6 3.4 1 6 1s4.7-.4 6-1v-2.8c-1.5.5-3.7.8-6 .8s-4.5-.3-6-.8z"/></svg>
+          <span>НСИ и материалы</span>
+        </a>
+        <a href="#/integration" data-nav="integration">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v2H7zm0 4h10v2H7zm0 4h6v2H7zM4 4h16v16H4V4zm2 2v12h12V6H6z"/></svg>
+          <span>Интеграция</span>
+        </a>
+        <a href="#/mapping" data-nav="mapping">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v4H4V5zm0 6h7v8H4v-8zm9 0h7v3h-7v-3zm0 5h7v3h-7v-3z"/></svg>
+          <span>Правила и роли</span>
+        </a>
+        <a href="#/journal" data-nav="journal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l5 5v13H6V3zm2 2v14h10V9h-5V5H8zm2 5h6v2h-6v-2zm0 4h6v2h-6v-2z"/></svg>
+          <span>Журнал обмена</span>
+        </a>
+        <a href="#/scenarios" data-nav="scenarios">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7V5z"/></svg>
+          <span>Демо-сценарии</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="proto-note">
+          <strong>Кликабельный прототип</strong>
+          <span>Данные демонстрационные,<br>без реального бэкенда</span>
+        </div>
+        <div class="foot-actions">
+          <a class="foot-link" href="#/about">О прототипе</a>
+          <button class="foot-link" type="button" data-action="reset">Сбросить демо</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <button class="burger" type="button" aria-label="Меню" data-action="toggle-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="topbar-title">Подсистема интеграции <span class="muted">IPS PLM ↔ 1С:ERP</span></div>
+        <div class="topbar-right">
+          <div class="pill" id="pill-plm"><span class="dot"></span>PLM</div>
+          <div class="pill" id="pill-erp"><span class="dot"></span>ERP</div>
+          <div class="pill" id="pill-bus"><span class="dot"></span>Сервис</div>
+          <div class="user-chip" title="Роль в демо">
+            <span class="avatar">АИ</span>
+            <span class="user-meta"><strong>Администратор</strong><small>интеграции</small></span>
+          </div>
+        </div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
